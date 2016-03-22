@@ -1,1 +1,1 @@
-Welcome to the helix2Tool wiki!
+Welcome to the [comm:helix2Tool wiki!] new wiki.
